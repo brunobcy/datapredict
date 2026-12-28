@@ -1,0 +1,31 @@
+﻿produto_id,nome,categoria,preco_unitario,custo_unitario
+1,Produto Sintético 001,Alimentos,51.21,29.79
+2,Produto Sintético 002,Bebidas sem álcool,56.37,37.16
+3,Produto Sintético 003,Higiene,9.74,7.24
+4,Produto Sintético 004,Limpeza,50.43,34.59
+5,Produto Sintético 005,Mercearia,11.81,6.91
+6,Produto Sintético 006,Alimentos,26.62,19.38
+7,Produto Sintético 007,Bebidas sem álcool,43.28,30.16
+8,Produto Sintético 008,Higiene,31.05,16.09
+9,Produto Sintético 009,Limpeza,37.83,17.75
+10,Produto Sintético 010,Mercearia,54.49,34.84
+11,Produto Sintético 011,Alimentos,50.24,27.95
+12,Produto Sintético 012,Bebidas sem álcool,63.21,45.38
+13,Produto Sintético 013,Higiene,51.48,26.17
+14,Produto Sintético 014,Limpeza,32.47,15.04
+15,Produto Sintético 015,Mercearia,13.41,8.78
+16,Produto Sintético 016,Alimentos,49.43,36.59
+17,Produto Sintético 017,Bebidas sem álcool,23.88,13.4
+18,Produto Sintético 018,Higiene,32.64,16.54
+19,Produto Sintético 019,Limpeza,11.93,7.07
+20,Produto Sintético 020,Mercearia,17.84,11.61
+21,Produto Sintético 021,Alimentos,30.67,21.46
+22,Produto Sintético 022,Bebidas sem álcool,46.72,25.4
+23,Produto Sintético 023,Higiene,54.77,37.87
+24,Produto Sintético 024,Limpeza,27.64,14.83
+25,Produto Sintético 025,Mercearia,45.63,22.45
+26,Produto Sintético 026,Alimentos,16.19,7.32
+27,Produto Sintético 027,Bebidas sem álcool,52.0,33.77
+28,Produto Sintético 028,Higiene,47.02,32.17
+29,Produto Sintético 029,Limpeza,31.99,19.86
+30,Produto Sintético 030,Mercearia,12.53,6.07

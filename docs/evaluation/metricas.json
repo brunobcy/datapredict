@@ -1,0 +1,22 @@
+{
+  "dados": "100% sintéticos",
+  "corte": "2025-11-30",
+  "teste_inicio": "2025-12-01",
+  "teste_fim": "2025-12-30",
+  "linhas_historico": 42000,
+  "linhas_teste": 1800,
+  "total_observado_unidades": 21120,
+  "baseline_media_8_semanas": {
+    "MAE_unidades": 2.777361111111111,
+    "WAPE_percentual": 23.67069128787879,
+    "vies_medio_unidades": -0.8445944444444444,
+    "total_previsto_unidades": 19599.73
+  },
+  "comparador_ultima_semana": {
+    "MAE_unidades": 3.6933333333333334,
+    "WAPE_percentual": 31.477272727272727,
+    "vies_medio_unidades": 0.013333333333333334,
+    "total_previsto_unidades": 21144.0
+  },
+  "reducao_relativa_MAE_percentual": 24.80069193742479
+}

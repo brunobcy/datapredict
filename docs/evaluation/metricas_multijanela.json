@@ -1,0 +1,11 @@
+{
+  "janelas": 12,
+  "dias_por_janela": 28,
+  "total_pares": 20160,
+  "mae_baseline": 2.647265873015873,
+  "mae_ingenuo": 3.474801587301587,
+  "wape_baseline_pct": 26.3061574557858,
+  "wape_ingenuo_pct": 34.52946627496599,
+  "reducao_relativa_MAE_pct": 23.815337178096275,
+  "janelas_melhores": 12
+}
